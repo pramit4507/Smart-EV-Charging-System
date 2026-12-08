@@ -1,0 +1,4 @@
+Install using Arduino IDE Library Manager:
+- ArduinoJson (Benoit Blanchon)
+- LiquidCrystal_I2C (choose a compatible library)
+ESP32 board package: install Espressif Systems ESP32 in Boards Manager.
