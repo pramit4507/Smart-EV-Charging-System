@@ -133,7 +133,7 @@ import {
 } from "lucide-react";
 
 // Backend configuration
-const API = "https://smart-ev-charging-station.onrender.com";
+const API = "https://smart-ev-charging-system.onrender.com";
 
 const money = (n) => `₹${Number(n || 0).toFixed(2)}`;
 
